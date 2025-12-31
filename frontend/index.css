@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: aquamarine;
+}
+
+/* Welcome Page Styles */
+
+.welcome-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.welcome-section .logo {
+  width: 100px;
+}
+
+.welcome-section .title {
+  margin-bottom: 20px;
+}
+
+.welcome-section .username-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.welcome-section .username-form input {
+  font-size: 18px;
+  display: block;
+  text-align: center;
+  background-color: beige;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+}
+
+.welcome-section .username-form button {
+  display: block;
+  border: none;
+  background-color: transparent;
+}
+
+.welcome-section .username-form button img {
+  width: 50px;
+}
+
+.welcome-section .username-form button img:hover {
+  cursor: pointer;
+}
+
+/* • -- • -- • -- • -- • -- • -- • -- • -- • -- • -- • */
+
+/* Welcome Page Styles */
+
+.chat-section .messages-div {
+  margin-bottom: 84px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.chat-section .messages-div .message {
+  max-width: 75%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.messages-div .message.me {
+  align-self: flex-end;
+  background-color: #007bff;
+  color: white;
+  border-top-right-radius: 0;
+}
+
+.chat-section .messages-div .message.other {
+  align-self: flex-start;
+  background-color: #f1f1f1;
+  border-top-left-radius: 0;
+}
+
+.message p {
+  margin: 0;
+  font-size: 18px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.username {
+  color: green;
+}
+
+.time {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 4px;
+  display: block;
+  text-align: right;
+}
+
+.chat-section .message-form {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+}
+
+.chat-section .message-form input {
+  display: block;
+  flex-grow: 1;
+  font-size: 18px;
+  background-color: beige;
+  padding: 10px;
+  padding-left: 15px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+}
+
+.chat-section .message-form button {
+  display: block;
+  background-color: rgb(150, 228, 150);
+  border-radius: 9999px;
+  padding: 10px;
+  border: none;
+}
+
+.chat-section .message-form button img {
+  width: 30px;
+}
+
+.chat-section .message-form button img:hover {
+  cursor: pointer;
+}
+
+/* • -- • -- • -- • -- • -- • -- • -- • -- • -- • -- • */
+
+.hidden {
+  display: none;
+}

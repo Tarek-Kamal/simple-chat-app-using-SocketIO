@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="icon" href="./img/chat.png" type="img/png" />
+    <title>Chat App</title>
+  </head>
+  <body>
+    <section class="welcome-section" id="welcome-section">
+      <img
+        src="./img/chat.png"
+        alt="Chat App Logo"
+        class="logo"
+        title="Chat App Logo"
+      />
+      <h1 class="title">Chat App</h1>
+      <p>Welcome To Our Simple Chat App</p>
+      <p>Enter username to use it during chat</p>
+      <form class="username-form" id="username-form">
+        <input
+          type="text"
+          placeholder="Username"
+          title="Enter Username"
+          id="username-input"
+        />
+        <button type="submit">
+          <img src="./img/enter.png" alt="Enter Chat" title="Enter Chat" />
+        </button>
+      </form>
+    </section>
+    <section class="chat-section hidden" id="chat-section">
+      <div class="messages-div" id="messages-div"></div>
+      <form class="message-form" id="message-form">
+        <input
+          type="text"
+          placeholder="Message"
+          title="Enter Message"
+          id="message-input"
+        />
+        <button type="submit">
+          <img src="./img/send.png" alt="Send Message" title="Send Message" />
+        </button>
+      </form>
+    </section>
+    <script src="socket.io/socket.io.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
